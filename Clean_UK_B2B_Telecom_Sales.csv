@@ -1,0 +1,121 @@
+Account_ID,UK_Region,Client_Tier,Service_Plan,Account_Manager,Tenure_Months,Marketing_Spend_GBP,Sales_Calls_Quarter,Support_Tickets_Quarter,Monthly_Revenue_GBP,Churned,Churn_Flag
+UK-TEL-1001,London,Enterprise,Enterprise SD-WAN,M. Davies,9,3163.52,7,3.0,6014.33,No,0
+UK-TEL-1002,Yorkshire,Enterprise,Dedicated Fibre,R. Kaur,6,3620.65,19,4.0,7631.24,Yes,1
+UK-TEL-1003,South East,SME,VoIP Cloud,L. Bennett,60,3752.4,3,3.0,3138.29,No,0
+UK-TEL-1004,North West,SME,Dedicated Fibre,J. Evans,55,2961.49,19,2.0,3120.86,No,0
+UK-TEL-1005,Midlands,SME,VoIP Cloud,R. Kaur,52,2385.55,16,1.0,2234.54,No,0
+UK-TEL-1006,Midlands,SME,Dedicated Fibre,M. Davies,47,683.9,20,1.0,2275.19,No,0
+UK-TEL-1007,Midlands,Enterprise,Unified Comms,S. Patel,13,3042.3,3,2.0,6408.4,No,0
+UK-TEL-1008,Scotland,Enterprise,Enterprise SD-WAN,R. Kaur,31,2298.57,21,1.0,6656.68,No,0
+UK-TEL-1009,North West,SME,VoIP Cloud,S. Patel,58,1842.35,7,1.0,2247.75,Yes,1
+UK-TEL-1010,South East,Mid-Market,VoIP Cloud,L. Bennett,38,3481.6,2,0.0,4527.87,No,0
+UK-TEL-1011,Midlands,SME,Enterprise SD-WAN,J. Evans,27,778.07,25,5.0,2246.76,No,0
+UK-TEL-1012,Yorkshire,SME,VoIP Cloud,A. Sharma,23,2074.93,16,6.0,2737.72,Yes,1
+UK-TEL-1013,Scotland,SME,VoIP Cloud,J. Evans,59,438.6,24,2.0,2413.45,No,0
+UK-TEL-1014,Midlands,SME,Dedicated Fibre,R. Kaur,38,1993.45,11,4.0,2324.69,No,0
+UK-TEL-1015,Midlands,Enterprise,VoIP Cloud,S. Patel,12,591.43,20,3.0,5700.78,No,0
+UK-TEL-1016,Midlands,SME,Unified Comms,S. Patel,39,803.98,18,3.0,1806.29,No,0
+UK-TEL-1017,London,Mid-Market,Unified Comms,M. Davies,11,799.59,6,2.0,2494.18,No,0
+UK-TEL-1018,North West,Mid-Market,Enterprise SD-WAN,S. Patel,26,2607.32,5,1.0,3733.34,No,0
+UK-TEL-1019,London,SME,VoIP Cloud,M. Davies,37,2936.55,11,1.0,3234.1,No,0
+UK-TEL-1020,London,Enterprise,Enterprise SD-WAN,L. Bennett,51,2385.55,25,2.0,7292.21,No,0
+UK-TEL-1021,North West,Enterprise,Unified Comms,A. Sharma,37,3671.39,18,5.0,7430.19,Yes,1
+UK-TEL-1022,Midlands,SME,VoIP Cloud,R. Kaur,50,1674.56,11,3.0,1708.52,No,0
+UK-TEL-1023,London,Mid-Market,VoIP Cloud,M. Davies,38,1371.42,18,5.0,3772.43,No,0
+UK-TEL-1024,London,SME,Enterprise SD-WAN,A. Sharma,20,3353.24,21,3.0,4633.45,No,0
+UK-TEL-1025,London,SME,Unified Comms,S. Patel,51,1160.23,25,5.0,2567.18,No,0
+UK-TEL-1026,South East,SME,VoIP Cloud,S. Patel,41,3674.96,6,3.0,2710.66,No,0
+UK-TEL-1027,Midlands,Mid-Market,Enterprise SD-WAN,A. Sharma,34,441.33,3,2.0,2331.24,No,0
+UK-TEL-1028,North West,Mid-Market,Unified Comms,S. Patel,26,3697.59,7,2.0,4567.38,No,0
+UK-TEL-1029,Unknown,SME,Enterprise SD-WAN,L. Bennett,25,546.74,22,3.0,1964.89,No,0
+UK-TEL-1030,Midlands,SME,Dedicated Fibre,L. Bennett,34,3429.89,3,7.0,3345.32,No,0
+UK-TEL-1031,North West,Enterprise,VoIP Cloud,A. Sharma,39,2194.18,14,1.0,6738.61,No,0
+UK-TEL-1032,Midlands,SME,Dedicated Fibre,M. Davies,14,3776.08,12,3.0,3883.71,No,0
+UK-TEL-1033,Midlands,SME,Unified Comms,M. Davies,51,650.91,12,3.0,1566.52,No,0
+UK-TEL-1034,Yorkshire,Mid-Market,Dedicated Fibre,A. Sharma,57,2283.1,17,3.0,4493.0,No,0
+UK-TEL-1035,Yorkshire,Enterprise,Dedicated Fibre,M. Davies,15,3695.63,12,1.0,6619.32,No,0
+UK-TEL-1036,Scotland,SME,Unified Comms,M. Davies,25,2178.53,20,6.0,2715.42,Yes,1
+UK-TEL-1037,London,Mid-Market,Enterprise SD-WAN,L. Bennett,27,2539.96,16,2.0,4009.35,No,0
+UK-TEL-1038,Midlands,Mid-Market,Dedicated Fibre,M. Davies,37,2765.55,24,2.0,4716.77,No,0
+UK-TEL-1039,South East,SME,Enterprise SD-WAN,J. Evans,43,1945.44,24,1.0,3171.89,No,0
+UK-TEL-1040,London,Mid-Market,Dedicated Fibre,R. Kaur,32,2533.7,17,2.0,4191.66,No,0
+UK-TEL-1041,Midlands,SME,Enterprise SD-WAN,S. Patel,19,2386.67,12,2.0,2424.22,No,0
+UK-TEL-1042,North West,Mid-Market,Unified Comms,J. Evans,51,3463.94,23,3.0,5477.76,No,0
+UK-TEL-1043,Midlands,Mid-Market,Dedicated Fibre,M. Davies,22,554.52,17,0.0,2893.03,No,0
+UK-TEL-1044,Yorkshire,Mid-Market,Unified Comms,L. Bennett,50,1355.27,9,1.0,3171.67,No,0
+UK-TEL-1045,London,SME,Dedicated Fibre,A. Sharma,27,3631.4,5,2.0,3428.28,Yes,1
+UK-TEL-1046,South East,Enterprise,Unified Comms,M. Davies,24,3426.9,9,1.0,6846.09,No,0
+UK-TEL-1047,London,SME,Unified Comms,L. Bennett,15,1949.23,5,2.0,2157.14,No,0
+UK-TEL-1048,North West,SME,Dedicated Fibre,R. Kaur,21,2385.55,25,2.0,3766.16,No,0
+UK-TEL-1049,North West,SME,Dedicated Fibre,M. Davies,51,1343.1,4,3.0,1755.99,No,0
+UK-TEL-1050,Midlands,Mid-Market,Dedicated Fibre,A. Sharma,38,1039.61,4,1.0,3007.73,No,0
+UK-TEL-1051,Yorkshire,Mid-Market,VoIP Cloud,L. Bennett,14,1976.57,19,6.0,4180.4,No,0
+UK-TEL-1052,South East,SME,Enterprise SD-WAN,L. Bennett,43,1601.4,20,3.0,3296.82,No,0
+UK-TEL-1053,Yorkshire,Mid-Market,VoIP Cloud,L. Bennett,21,2384.43,20,0.0,4443.17,No,0
+UK-TEL-1054,Scotland,SME,VoIP Cloud,R. Kaur,14,664.3,22,2.0,2295.09,No,0
+UK-TEL-1055,North West,Mid-Market,Unified Comms,M. Davies,11,3712.94,6,1.0,4918.99,No,0
+UK-TEL-1056,Yorkshire,SME,Dedicated Fibre,R. Kaur,9,3753.12,19,5.0,3966.79,Yes,1
+UK-TEL-1057,Midlands,Mid-Market,Enterprise SD-WAN,S. Patel,30,2773.75,11,1.0,3924.69,No,0
+UK-TEL-1058,Midlands,SME,Unified Comms,S. Patel,16,2222.73,23,2.0,2963.82,No,0
+UK-TEL-1059,Midlands,Enterprise,VoIP Cloud,M. Davies,33,1452.39,22,3.0,5971.48,No,0
+UK-TEL-1060,London,SME,Dedicated Fibre,R. Kaur,54,3166.9,7,3.0,2690.87,No,0
+UK-TEL-1061,London,SME,Unified Comms,A. Sharma,21,2728.09,2,4.0,2624.49,No,0
+UK-TEL-1062,London,SME,Dedicated Fibre,L. Bennett,60,952.9,6,1.0,1319.05,No,0
+UK-TEL-1063,Scotland,Enterprise,Unified Comms,L. Bennett,49,3497.15,10,1.0,6991.35,No,0
+UK-TEL-1064,London,Enterprise,Dedicated Fibre,M. Davies,18,3196.63,13,4.0,6807.27,No,0
+UK-TEL-1065,London,SME,VoIP Cloud,S. Patel,55,3629.32,15,5.0,3669.49,No,0
+UK-TEL-1066,North West,Mid-Market,Enterprise SD-WAN,S. Patel,7,2867.45,3,2.0,4043.46,No,0
+UK-TEL-1067,Midlands,Enterprise,VoIP Cloud,L. Bennett,37,2485.61,18,4.0,6435.98,No,0
+UK-TEL-1068,Scotland,Mid-Market,Enterprise SD-WAN,M. Davies,14,1822.03,15,6.0,3932.93,No,0
+UK-TEL-1069,Midlands,Mid-Market,Dedicated Fibre,R. Kaur,27,3571.28,14,2.0,5349.89,No,0
+UK-TEL-1070,Yorkshire,SME,Unified Comms,S. Patel,54,3344.62,10,3.0,3394.09,No,0
+UK-TEL-1071,South East,SME,VoIP Cloud,R. Kaur,23,553.74,16,5.0,1456.2,No,0
+UK-TEL-1072,Midlands,Enterprise,Enterprise SD-WAN,S. Patel,38,489.65,23,2.0,5338.02,No,0
+UK-TEL-1073,Midlands,Enterprise,VoIP Cloud,S. Patel,55,1679.98,16,3.0,5925.09,Yes,1
+UK-TEL-1074,Scotland,Mid-Market,Enterprise SD-WAN,J. Evans,25,3155.88,25,4.0,4818.11,No,0
+UK-TEL-1075,South East,SME,VoIP Cloud,S. Patel,18,3756.74,12,3.0,3284.97,No,0
+UK-TEL-1076,South East,SME,Enterprise SD-WAN,A. Sharma,59,911.42,17,4.0,2061.47,No,0
+UK-TEL-1077,South East,Mid-Market,Enterprise SD-WAN,M. Davies,41,2420.04,18,2.0,4155.61,No,0
+UK-TEL-1078,Midlands,Enterprise,Dedicated Fibre,M. Davies,47,1695.03,5,2.0,5593.17,No,0
+UK-TEL-1079,London,Enterprise,Enterprise SD-WAN,R. Kaur,55,3697.71,2,5.0,7108.75,No,0
+UK-TEL-1080,Midlands,Mid-Market,Dedicated Fibre,S. Patel,44,3263.2,9,3.0,4293.36,No,0
+UK-TEL-1081,Scotland,Mid-Market,Enterprise SD-WAN,A. Sharma,60,3250.32,18,1.0,4357.81,No,0
+UK-TEL-1082,North West,SME,Unified Comms,R. Kaur,41,1993.56,4,2.0,1986.2,No,0
+UK-TEL-1083,London,SME,Unified Comms,J. Evans,16,1810.39,21,4.0,3041.4,No,0
+UK-TEL-1084,Midlands,Enterprise,Unified Comms,R. Kaur,33,2385.55,16,4.0,6021.1,No,0
+UK-TEL-1085,London,Mid-Market,Enterprise SD-WAN,R. Kaur,60,591.68,16,0.0,3136.12,No,0
+UK-TEL-1086,London,SME,Dedicated Fibre,S. Patel,7,3340.06,25,1.0,3727.39,Yes,1
+UK-TEL-1087,South East,SME,Dedicated Fibre,J. Evans,37,3163.86,23,6.0,4004.67,Yes,1
+UK-TEL-1088,South East,Mid-Market,Enterprise SD-WAN,R. Kaur,25,3799.04,15,2.0,5336.29,Yes,1
+UK-TEL-1089,Scotland,SME,Unified Comms,A. Sharma,31,3788.57,24,2.0,3949.17,No,0
+UK-TEL-1090,North West,SME,Unified Comms,A. Sharma,45,2288.47,15,4.0,2797.96,No,0
+UK-TEL-1091,Midlands,Mid-Market,Dedicated Fibre,M. Davies,13,3014.56,25,2.0,5641.6,No,0
+UK-TEL-1092,South East,Mid-Market,Unified Comms,J. Evans,20,3612.2,3,3.0,4073.97,No,0
+UK-TEL-1093,South East,Mid-Market,VoIP Cloud,J. Evans,49,3288.8,14,0.0,4020.94,No,0
+UK-TEL-1094,North West,SME,Dedicated Fibre,M. Davies,14,1240.98,15,0.0,2615.65,No,0
+UK-TEL-1095,South East,Mid-Market,Unified Comms,R. Kaur,11,1931.85,25,0.0,4628.51,No,0
+UK-TEL-1096,North West,SME,Dedicated Fibre,J. Evans,12,839.14,20,1.0,1935.5,No,0
+UK-TEL-1097,North West,SME,VoIP Cloud,A. Sharma,60,3643.77,8,1.0,3338.9,No,0
+UK-TEL-1098,London,Mid-Market,Dedicated Fibre,A. Sharma,46,2460.99,4,5.0,3200.92,No,0
+UK-TEL-1099,Midlands,Mid-Market,Dedicated Fibre,S. Patel,19,1177.39,16,9.0,3366.44,Yes,1
+UK-TEL-1100,Midlands,Enterprise,Dedicated Fibre,J. Evans,40,2683.78,24,0.0,7432.53,No,0
+UK-TEL-1101,Midlands,Mid-Market,Dedicated Fibre,R. Kaur,9,2501.64,15,1.0,3961.15,No,0
+UK-TEL-1102,South East,Mid-Market,VoIP Cloud,M. Davies,48,1617.75,12,4.0,3748.52,No,0
+UK-TEL-1103,London,SME,Enterprise SD-WAN,M. Davies,15,786.1,16,1.0,2043.27,No,0
+UK-TEL-1104,North West,SME,Dedicated Fibre,R. Kaur,42,2683.35,14,1.0,3226.41,No,0
+UK-TEL-1105,Yorkshire,SME,Dedicated Fibre,L. Bennett,44,2169.05,19,3.0,2745.37,No,0
+UK-TEL-1106,London,SME,Unified Comms,S. Patel,11,3025.88,7,4.0,2807.7,No,0
+UK-TEL-1107,London,Enterprise,Dedicated Fibre,M. Davies,52,2168.56,4,4.0,5143.19,No,0
+UK-TEL-1108,South East,SME,Unified Comms,J. Evans,29,3297.42,20,4.0,3494.99,No,0
+UK-TEL-1109,London,Enterprise,Enterprise SD-WAN,S. Patel,60,2276.48,16,4.0,6806.93,No,0
+UK-TEL-1110,Midlands,Mid-Market,VoIP Cloud,J. Evans,4,2307.19,24,2.0,4104.41,Yes,1
+UK-TEL-1111,London,Mid-Market,VoIP Cloud,A. Sharma,7,3380.62,6,1.0,4044.3,No,0
+UK-TEL-1112,Midlands,Mid-Market,Enterprise SD-WAN,S. Patel,31,1771.84,11,1.0,3720.76,No,0
+UK-TEL-1113,Yorkshire,Mid-Market,VoIP Cloud,M. Davies,39,855.65,8,0.0,2907.14,No,0
+UK-TEL-1114,Scotland,Mid-Market,Enterprise SD-WAN,S. Patel,40,497.86,18,0.0,3225.06,No,0
+UK-TEL-1115,South East,SME,Enterprise SD-WAN,S. Patel,21,2967.47,8,0.0,2531.73,No,0
+UK-TEL-1116,Scotland,Mid-Market,Enterprise SD-WAN,S. Patel,10,2509.05,23,0.0,5413.3,No,0
+UK-TEL-1117,Scotland,SME,VoIP Cloud,L. Bennett,50,2793.87,13,2.0,2625.5,No,0
+UK-TEL-1118,Midlands,SME,Unified Comms,S. Patel,47,1124.08,18,1.0,2244.64,No,0
+UK-TEL-1119,Scotland,Mid-Market,Enterprise SD-WAN,J. Evans,3,863.66,14,3.0,2985.85,No,0
+UK-TEL-1120,North West,SME,Dedicated Fibre,A. Sharma,24,449.45,21,3.0,1471.82,No,0
